@@ -1,0 +1,11 @@
+# Compile main.rt into an executable named hello
+# rattle-mac main.rt -o hello
+
+# Run the executable
+# ./hello (./executable-file-name)
+
+
+fn main() -> u8 {
+    println!("Hello, World!");
+    0
+}
